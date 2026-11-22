@@ -6,6 +6,12 @@
       "signup_url": "https://www.comptia.org/en-au/certifications",
       "title": "CompTIA Voucher Terms & Conditions | CompTIA Australia"
     },
+    "https://www.comptia.org/en-au/legal/product-terms/voucher-terms?sfredirect=%2Ftesting%2Ftesting-policies-procedures%2Ftest-policies%2Fcomptia-voucher-terms-conditions": {
+      "fingerprint": "a6559c867e960b292efa60d5dce8bad3a7aee4310861e1e5ddf0bb76e846e579",
+      "last_alerted": "2026-11-22T16:15:17.252964+00:00",
+      "signup_url": "https://www.comptia.org/en-au/certifications",
+      "title": "CompTIA Voucher Terms & Conditions | CompTIA Australia"
+    },
     "https://www.comptia.org/en-eu/legal/product-terms/voucher-terms": {
       "fingerprint": "0483ce241cc8f789f23838679f89d8413df5ac21baafd4444be1d804a89a3815",
       "last_alerted": "2026-11-17T17:37:16.318961+00:00",
@@ -25,6 +31,6 @@
       "title": "CompTIA Voucher Terms & Conditions | CompTIA South Africa"
     }
   },
-  "updated_at": "2026-11-17T17:37:16.318961+00:00",
+  "updated_at": "2026-11-22T16:15:17.252964+00:00",
   "version": 1
 }
