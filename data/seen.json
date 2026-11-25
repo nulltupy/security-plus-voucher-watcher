@@ -1,5 +1,11 @@
 {
   "items": {
+    "https://accesscomputertraining.com/comptia-certification-cost": {
+      "fingerprint": "ad39aac1e5d61ec21a9d7774f2e0a7bb855bbdc95d6a2e8e90b9c94116848119",
+      "last_alerted": "2026-11-25T18:38:00.448897+00:00",
+      "signup_url": "https://www.comptia.org/certifications",
+      "title": "CompTIA Certification Cost 2026 — Exams, Training & Funding | ACT"
+    },
     "https://www.comptia.org/en-au/legal/product-terms/voucher-terms": {
       "fingerprint": "8a6cd5611d7b7a6a83f3bf931c20b325fc1985a974d93f8a0878a454bc2e24b1",
       "last_alerted": "2026-11-17T17:37:16.318961+00:00",
@@ -31,6 +37,6 @@
       "title": "CompTIA Voucher Terms & Conditions | CompTIA South Africa"
     }
   },
-  "updated_at": "2026-11-22T16:15:17.252964+00:00",
+  "updated_at": "2026-11-25T18:38:00.448897+00:00",
   "version": 1
 }
